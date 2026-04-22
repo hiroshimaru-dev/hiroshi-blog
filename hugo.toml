@@ -1,0 +1,36 @@
+baseURL = "https://hiroshi-blog.pages.dev"
+languageCode = "ja"
+title = "ひろしの日記"
+defaultContentLanguage = "ja"
+theme = ""
+
+[params]
+  description = "日々のことを気ままに書く雑記ブログ"
+  author = "ひろし"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = "monokai"
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[menu]
+  [[menu.main]]
+    name = "ホーム"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "記事一覧"
+    url = "/posts/"
+    weight = 2
+  [[menu.main]]
+    name = "プロフィール"
+    url = "/about/"
+    weight = 3

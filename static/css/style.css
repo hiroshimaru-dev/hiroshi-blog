@@ -1,0 +1,32 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --color-bg: #faf9f7; --color-surface: #fff; --color-text: #2d2d2d; --color-text-muted: #6b6b6b; --color-primary: #3b82f6; --color-primary-light: #eff6ff; --color-accent: #f59e0b; --color-border: #e5e5e5; --font-body: "Noto Sans JP", sans-serif; --font-heading: "M PLUS Rounded 1c", sans-serif; --max-width: 720px; --radius: 12px; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body { font-family: var(--font-body); color: var(--color-text); background: var(--color-bg); line-height: 1.8; min-height: 100vh; display: flex; flex-direction: column; }
+a { color: var(--color-primary); text-decoration: none; }
+.container { max-width: var(--max-width); margin: 0 auto; padding: 0 1.5rem; width: 100%; }
+.site-header { border-bottom: 1px solid var(--color-border); padding: 1rem 0; position: sticky; top: 0; z-index: 100; backdrop-filter: blur(8px); background: rgba(255,255,255,.9); }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; }
+.site-logo { font-family: var(--font-heading); font-size: 1.3rem; font-weight: 700; color: var(--color-text); }
+.site-nav { display: flex; gap: 1.5rem; }
+.site-nav a { color: var(--color-text-muted); font-size: .9rem; }
+.hero { text-align: center; padding: 3rem 0 2rem; }
+.hero h1 { font-family: var(--font-heading); font-size: 2.2rem; margin-bottom: .5rem; background: linear-gradient(135deg, var(--color-primary), var(--color-accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.hero-desc { color: var(--color-text-muted); }
+.posts-list { padding-bottom: 3rem; }
+.posts-list h2 { font-family: var(--font-heading); font-size: 1.3rem; margin-bottom: 1.2rem; padding-bottom: .5rem; border-bottom: 2px solid var(--color-primary-light); }
+.post-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); padding: 1.2rem 1.5rem; margin-bottom: 1rem; transition: transform .2s; }
+.post-card:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(0,0,0,.06); }
+.post-card a { color: inherit; display: block; }
+.post-card h3 { font-family: var(--font-heading); font-size: 1.15rem; }
+.post-card time { font-size: .82rem; color: var(--color-text-muted); }
+.post-card p { font-size: .92rem; color: var(--color-text-muted); margin-top: .5rem; }
+.post-single { padding: 2rem 0 3rem; }
+.post-header h1 { font-family: var(--font-heading); font-size: 1.9rem; line-height: 1.4; }
+.post-meta { font-size: .85rem; color: var(--color-text-muted); }
+.post-content h2 { font-family: var(--font-heading); font-size: 1.4rem; margin: 2rem 0 .8rem; }
+.post-content p { margin-bottom: 1.2rem; }
+.post-content blockquote { border-left: 3px solid var(--color-accent); padding: .8rem 1.2rem; margin: 1.5rem 0; background: var(--color-primary-light); border-radius: 0 var(--radius) var(--radius) 0; }
+.list-page { padding: 2rem 0 3rem; }
+.list-page h1 { font-family: var(--font-heading); font-size: 1.6rem; margin-bottom: 1.5rem; }
+.site-footer { margin-top: auto; padding: 2rem 0; text-align: center; border-top: 1px solid var(--color-border); font-size: .85rem; color: var(--color-text-muted); }
+@media (max-width: 640px) { .hero h1 { font-size: 1.7rem; } .site-nav { gap: 1rem; } }
